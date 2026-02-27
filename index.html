@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Valorant Rank Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Matheus Almeida</h1>
+        <p class="subtitle">Valorant Rank Tracker</p>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="rank-section">
+            <h2>Rank Atual</h2>
+            <div class="rank-card">
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <p class="rank-name">Bronze 2</p>
+                <p class="rank-rr" id="rankRR">80 / 100 RR</p>
+
+                <input type="number" id="rrInput" placeholder="Digite seu RR" min="0" max="100">
+                <button id="updateButton">Atualizar RR</button>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="stat-card">
+                <h3>Winrate</h3>
+                <p>52%</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>KDA</h3>
+                <p>1.45</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>HS%</h3>
+                <p>18%</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Games</h3>
+                <p>120</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

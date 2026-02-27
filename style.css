@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f1923;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+}
+
+h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+/* HEADER */
+
+.header {
+  text-align: center;
+  padding: 30px;
+  background-color: #1f2a36;
+}
+
+.subtitle {
+  color: #ff4655;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+  padding: 40px;
+  flex: 1;
+}
+
+/* RANK */
+
+.rank-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.rank-card {
+  background: #1f2a36;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px 60px;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(255, 70, 85, 0.3);
+  transition: 0.3s ease;
+}
+
+.rank-card:hover {
+  transform: scale(1.03);
+}
+
+.rank-name {
+  font-size: 24px;
+  color: #ff4655;
+  font-weight: bold;
+}
+
+/* STATS */
+
+.stats-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background-color: #1f2a36;
+  padding: 20px;
+  width: 150px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(255, 70, 85, 0.15);
+  transition: 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(255, 70, 85, 0.5);
+}
+
+.progress-bar {
+  width: 200px;
+  height: 10px;
+  background-color: #2a3645;
+  border-radius: 10px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  width: 45%; /* Representa 45 RR */
+  background-color: #ff4655;
+}
