@@ -26,3 +26,26 @@ updateButton.addEventListener("click", function () {
     rankRR.textContent = rrValue + " / 100 RR";
 
 });
+
+let winsInput = document.getElementById("winsInput");
+let lossesInput = document.getElementById("lossesInput");
+let calcWinrateButton = document.getElementById("calcWinrate");
+let winrateValue = document.getElementById("winrateValue");
+
+calcWinrateButton.addEventListener("click", function () {
+
+    let wins = Number(winsInput.value);
+    let losses = Number(lossesInput.value);
+
+    let totalGames = wins + losses;
+
+    if (totalGames === 0) {
+        winrateValue.textContent = "0%";
+        return;
+    }
+
+    let winrate = (wins / totalGames) * 100;
+
+    winrateValue.textContent = winrate.toFixed(1) + "%";
+
+});

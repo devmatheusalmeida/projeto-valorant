@@ -33,7 +33,11 @@
         <section class="stats-section">
             <div class="stat-card">
                 <h3>Winrate</h3>
-                <p>52%</p>
+                <p id="winrateValue">52%</p>
+
+                <input type="number" id="winsInput" placeholder="Vitórias" min="0">
+                <input type="number" id="lossesInput" placeholder="Derrotas" min="0">
+                <button id="calcWinrate">Calcular</button>
             </div>
 
             <div class="stat-card">
