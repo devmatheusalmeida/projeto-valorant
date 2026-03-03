@@ -49,3 +49,46 @@ calcWinrateButton.addEventListener("click", function () {
     winrateValue.textContent = winrate.toFixed(1) + "%";
 
 });
+
+let matches = [];
+
+let addWinButton = document.getElementById("addWin");
+let addLossButton = document.getElementById("addLoss");
+
+addWinButton.addEventListener("click", function () {
+    matches.push("win");
+    updateStats();
+});
+
+addLossButton.addEventListener("click", function () {
+    matches.push("loss");
+    updateStats();
+});
+
+function updateStats() {
+
+    let wins = 0;
+    let losses = 0;
+
+    for (let i = 0; i < matches.length; i++) {
+
+        if (matches[i] === "win") {
+            wins++;
+        } else {
+            losses++;
+        }
+
+    }
+
+    let totalGames = wins + losses;
+
+    if (totalGames === 0) {
+        winrateValue.textContent = "0%";
+        return;
+    }
+
+    let winrate = (wins / totalGames) * 100;
+
+    winrateValue.textContent = winrate.toFixed(1) + "%";
+
+}
